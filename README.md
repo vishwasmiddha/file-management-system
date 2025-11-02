@@ -241,7 +241,7 @@ Or use an input file (keep it in the same directory as this README file):
 
 
 
-----------------------------------------------------------------END----------------------------------------------------------------------
+----------------------------------------------END----------------------------------------------------
 
 
 
@@ -250,4 +250,5 @@ Or use an input file (keep it in the same directory as this README file):
 
 
 Developed as part of COL106 Fall 2025, project on implementation of Heaps, Trees and hash maps.
+
 
